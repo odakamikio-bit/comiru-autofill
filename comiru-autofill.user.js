@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Comiru Autofill
-// @version      1.0.0
+// @version      1.0.1
 // @description  Comiru指導報告書の一部項目オートフィル
 // @match        https://comiru.jp/*/reports/new/compose*
 // @run-at       document-idle
@@ -41,7 +41,7 @@
   }
 
   // 共通設定
-  const delay = 15;
+  const delay = 14;
 
   const wait = (ms) =>
     new Promise(resolve => setTimeout(resolve, ms));
